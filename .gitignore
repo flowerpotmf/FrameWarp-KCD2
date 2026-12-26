@@ -1,0 +1,25 @@
+# Build outputs & binaries
+build/
+*.addon64
+*.dll
+*.exe
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+
+# Third-party build dependencies (fetched via scripts/fetch-deps.bat)
+deps/
+
+# Local logs, configs, and recordings
+*.log
+*.ini
+*.csv
+framewarp-ngx-logs/
+
+# IDE / OS metadata
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
