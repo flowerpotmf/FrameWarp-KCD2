@@ -1,5 +1,7 @@
 # Frame Warp for Kingdom Come: Deliverance II (CryEngine / DX12)
 
+[![Donate for AI Tokens](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate%20for%20AI%20Tokens-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
+
 A ReShade 6.9.1+ add-on that brings **Reflex 2-style Frame Warp** (late-stage camera reprojection) to **Kingdom Come: Deliverance II** (CryEngine / DX12), engineered to work cleanly alongside:
 
 - **[KCD2 - Native DLSS Frame Generation (DLSS 4 / MFG)](https://www.nexusmods.com/kingdomcomedeliverance2/mods/3942)** (`KCD2FrameGeneration` + NVIDIA Streamline 2.14.x)
@@ -131,6 +133,14 @@ build.bat --all    :: Builds the add-on AND runs all unit tests
 ```
 
 `scripts\fetch-deps.bat` automatically fetches ReShade `v6.9.1` headers, Dear ImGui `1.93.1` (`IMGUI_VERSION_NUM 19310`), NVIDIA Streamline `v2.14.16` headers + NGX SDK (`nvsdk_ngx_d.lib`), and MinHook into `deps\`.
+
+---
+
+## Support
+
+If this mod improved your KCD2 experience and you'd like to help cover AI tokens for future updates and modding projects, you can chip in here:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate%20for%20AI%20Tokens-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
 
 ---
 
