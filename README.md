@@ -1,6 +1,6 @@
 # Frame Warp for Kingdom Come: Deliverance II (CryEngine / DX12)
 
-[![Donate for AI Tokens](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate%20for%20AI%20Tokens-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
+[![Fuel AI Tokens for More Mods](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Fuel%20AI%20Tokens%20for%20More%20Mods-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
 
 A ReShade 6.9.1+ add-on that brings **Reflex 2-style Frame Warp** (late-stage camera reprojection) to **Kingdom Come: Deliverance II** (CryEngine / DX12), engineered to work cleanly alongside:
 
@@ -136,11 +136,13 @@ build.bat --all    :: Builds the add-on AND runs all unit tests
 
 ---
 
-## Support
+## Support Future Mods & Updates
 
-If this mod improved your KCD2 experience and you'd like to help cover AI tokens for future updates and modding projects, you can chip in here:
+This mod is 100% free and open-source (MIT) — no paywalls or locked features.
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Donate%20for%20AI%20Tokens-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
+Deep engine work like reverse-engineering CryEngine's DX12/CVar pipeline, calibrating RenoDX HDR HUD separation, and iterating through live shader and Streamline debugging burns through a lot of AI coding tokens. If Frame Warp made your playthrough noticeably smoother and you'd like to help fuel what comes next — keeping KCD2 compatible across game patches and bringing free Frame Warp, HDR, and engine mods to more games — every contribution goes directly toward token budgets for future open-source releases:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Fuel%20AI%20Tokens%20for%20More%20Mods-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/flowerpotmf)
 
 ---
 
