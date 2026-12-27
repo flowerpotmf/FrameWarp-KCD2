@@ -1,6 +1,6 @@
 @echo off
-rem Installs FrameWarp-KCD2.addon64 (and locates nvngx_latewarp.dll from a local
-rem install of THE FINALS if not already present) into Kingdom Come: Deliverance II.
+rem Installs FrameWarp-KCD2.addon64 (and optionally copies nvngx_latewarp.dll from a local
+rem install of THE FINALS if present) into Kingdom Come: Deliverance II.
 rem
 rem Usage:
 rem   install.bat                          Auto-detect KCD2 Steam folder and install
@@ -118,12 +118,10 @@ if defined LW_SRC (
     )
 ) else (
     echo.
-    echo   [ACTION NEEDED] nvngx_latewarp.dll was not found automatically.
-    echo   Copy nvngx_latewarp.dll from THE FINALS ^(free on Steam^):
-    echo     ^<SteamLibrary^>\steamapps\common\The Finals\Engine\Plugins\Runtime\Nvidia\StreamlineCore\Binaries\ThirdParty\Win64\nvngx_latewarp.dll
-    echo   into BOTH:
-    echo     !KCD2_BIN!\KCD2FrameGeneration\runtime\nvngx_latewarp.dll
-    echo     !KCD2_BIN!\..\Win64Shared\nvngx_latewarp.dll
+    echo   [INFO] Optional nvngx_latewarp.dll was not found automatically.
+    echo          NOT required for the default "FrameWarp clean warp" engine — you're ready to play!
+    echo          ^(Only needed if you switch Warp engine to "NVIDIA Latewarp" in ReShade: copy
+    echo          nvngx_latewarp.dll from THE FINALS into KCD2FrameGeneration\runtime\ and Win64Shared\.^)
 )
 
 :done

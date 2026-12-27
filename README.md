@@ -36,7 +36,7 @@ When you turn the mouse — especially with DLSS Frame Generation / Multi-Frame 
 ### 2. Zero-Zoom Edge Handling (Elastic Cushion & Live Auto-FOV Overscan)
 Two complementary methods eliminate stretched/blurred monitor edges without zooming in your view:
 
-- **Elastic Edge Cushion (Default, 0% Overscan)**: Keeps the central ~80% of the screen 100% rigid (exact aim responsiveness, 0% zoom) and applies a $C^1$-continuous monotonic cushion across the outermost peripheral border to absorb turn overflow cleanly with real sharp textures instead of smeared streaks.
+- **Elastic Edge Cushion (Default, 0% Overscan)**: Keeps the central ~80% of the screen 100% rigid (exact aim responsiveness, 0% zoom) and applies a C¹-continuous monotonic cushion across the outermost peripheral border to absorb turn overflow cleanly with real sharp textures instead of smeared streaks.
 - **Live Auto-FOV Overscan (`4%`–`6%` Recommended for 0% Edge Blur)**: Dynamically locates CryEngine's `gEnv->pConsole` in `WHGame.dll` via a patch-resilient PE XREF scan of `"cl_fov"` (no hardcoded offsets) and automatically raises both `cl_fov` and `r_DrawNearFoV` (hands/weapons) on the fly by the exact factor matching your overscan crop.
   - Visible framing stays at **0.0% net zoom** (live-tracked every frame via `tan(base_fov/2) / tan(actual_fov/2)` so there is zero zoom jump during KCD2's FOV blend ramp, and narrow cutscenes / bow aiming / horse-dash FOV changes are preserved cleanly).
   - Because CryEngine actually renders an extra ~50–75 px margin along all four borders, **both Frame Warp's turn margin and DLSS-G's own edge-disocclusion blur stay completely off-screen**.
@@ -71,7 +71,7 @@ Install these prerequisite mods first (none of their files are modified by Frame
 ## Installation
 
 ### Option A: Prebuilt Release (Easiest)
-1. Download `FrameWarp-KCD2.addon64` from the [Releases](../../releases) page.
+1. Download `FrameWarp-KCD2.addon64` from the [Releases](https://github.com/flowerpotmf/FrameWarp-KCD2/releases) page.
 2. Drop `FrameWarp-KCD2.addon64` directly into your KCD2 binary folder:
    ```text
    <SteamLibrary>\steamapps\common\KingdomComeDeliverance2\Bin\Win64MasterMasterSteamPGO\
@@ -106,7 +106,7 @@ install.bat --uninstall
 | **Warp engine** | `FrameWarp clean warp` | Custom bilinear rotation warp (no dithered border, no `nvngx_latewarp.dll` needed). |
 | **Restore DLSS-G HUD separation (RenoDX)** | `ON` | Feeds calibrated `HUDLessColor` + `UIAlpha` back into Streamline under RenoDX HDR, eliminating DLSS-G HUD blur halos even with Frame Warp OFF. |
 | **DLSS Frame Generation under Warp** | `ON` (or `OFF` for Warp-only) | Warps all real + DLSS-G generated frames. Uncheck to pause DLSS-G synthesis for pure Warp-only mode while keeping camera/depth tags active. |
-| **Edge fill mode** | `Elastic edge cushion` | Smooth $C^1$ peripheral edge cushion with zero smeared streaks and 0% zoom. |
+| **Edge fill mode** | `Elastic edge cushion` | Smooth C¹ peripheral edge cushion with zero smeared streaks and 0% zoom. |
 | **Auto-compensate KCD2 FOV (0% zoom overscan)** | `ON` | Live-adjusts KCD2's `cl_fov` and `r_DrawNearFoV` to match `Edge crop (overscan)` for 0% net zoom. |
 | **Edge crop (overscan)** | `4%` or `6%` (with Auto-FOV) / `0%` (without) | Click **`4%`** or **`6%`** with Auto-FOV ON to push both Frame Warp and DLSS-G edge blur completely off-screen with 0% net zoom. Click **`0%`** for pure elastic cushion. |
 | **Max warp angle** | `3.5 deg` | Smoothly caps true spherical warp angle across real + FG frames. |
